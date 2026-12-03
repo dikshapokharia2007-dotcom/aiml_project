@@ -202,6 +202,8 @@ Python, NumPy/Pandas, EDA, feature engineering, supervised ML with scikit-learn,
 ## 👩‍💻 Author
 
 **Ishika Singh Negi**
+**Nitya Bhardwaj**
+**Diksha Pokharia**
 B.Tech Computer Science & Engineering (2024–28), Maharaja Surajmal Institute of Technology, New Delhi (affiliated to GGSIPU)
 
 Training: NIELIT – Certificate Course in Machine Learning and AI Applications
